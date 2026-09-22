@@ -53,7 +53,7 @@ headers) under `src/`.
 | [`cmake/`](https://github.com/shimakaze09/Engine/tree/main/cmake) | Shared CMake helpers (strict compile flags) and toolchain files |
 | [`docs/`](https://github.com/shimakaze09/Engine/tree/main/docs) | Architecture invariants, product vision, decision records |
 | [`.claude/skills/`](https://github.com/shimakaze09/Engine/tree/main/.claude/skills) | Step-by-step procedures for contributors and agents: verifying a change, closing a finding, commenting, serialization, consolidating duplicated code, stewarding a PR |
-| [`.github/`](https://github.com/shimakaze09/Engine/tree/main/.github) | CI workflows, issue templates, and the [`main` branch ruleset](https://github.com/shimakaze09/Engine/blob/main/.github/rulesets/protect-main.json) |
+| [`.github/`](https://github.com/shimakaze09/Engine/tree/main/.github) | CI workflows and issue templates |
 
 ## How a frame runs
 

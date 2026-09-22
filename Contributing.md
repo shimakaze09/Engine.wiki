@@ -24,8 +24,8 @@ renderer or scripting behavior.
 
 ## How `main` is protected
 
-`main` is covered by the repository ruleset defined in
-[`.github/rulesets/protect-main.json`](https://github.com/shimakaze09/Engine/blob/main/.github/rulesets/protect-main.json):
+`main` is covered by the **Protect main** repository ruleset
+(*Settings → Rules → Rulesets*):
 
 | Rule | Effect |
 | --- | --- |
